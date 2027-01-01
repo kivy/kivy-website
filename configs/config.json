@@ -290,6 +290,21 @@
                 "pagetitle": "Gallery | Kivy: Cross-platform Python Framework for GUI apps Development",
                 "projects": [
                     {
+                        "title": "Scorer World",
+                        "image": "./static/images/projects_gallery/scorer_world-thumb.jpg",
+                        "description": "A retro football career game for Android, built with Python and Kivy. Play decisive scoring chances, train your player and progress through seasons.",
+                        "links": [
+                            {
+                                "name": "Website",
+                                "url": "https://scorer.clemir.com/"
+                            },
+                            {
+                                "name": "Google Play",
+                                "url": "https://play.google.com/store/apps/details?id=com.clemir.scorerworld"
+                            }
+                        ]
+                    },
+                    {
                         "title": "Mathpath: Math Solver",
                         "image": "./static/images/projects_gallery/mathpath_solver-thumb.jpg",
                         "description": "MathPath: Math Solver developing for students. It is a pure and advanced mathematical solver and console. It have simple interface and do not need to any internet connection for solve any problem. (Except step-by-step solutions) Also Mathpath developed by Kivy, KivyMD and it is full open-source on Github.",
